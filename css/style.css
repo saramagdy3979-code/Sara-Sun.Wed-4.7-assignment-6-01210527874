@@ -1,0 +1,959 @@
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.myNav .nav-item .nav-link {
+  color: #ffffff;
+  transition: all 1s;
+}
+.myNav .navbar-brand {
+  color: #cbfe1c;
+}
+.myNav .nav-item .nav-link:hover {
+  color: #cbfe1c;
+}
+.myNav .nav-item .nav-link.active {
+  color: #cbfe1c;
+}
+.myNav .nav-item .fa-bell:hover {
+  color: #cbfe1c !important;
+}
+.myNav .nav-item .fa-message:hover {
+  color: #cbfe1c !important;
+}
+.icons li {
+  color: #ffffff;
+  transition: all 1s;
+}
+.icons li:hover {
+  color: #cbfe1c;
+}
+.myNav button .navbar-toggler-icon:hover {
+  color: #cbfe1c;
+}
+.custom-toggler-icon {
+  color: #ffffff;
+  transition: all 1s;
+}
+.navbar-toggler:hover .custom-toggler-icon {
+  color: #cbfe1c;
+}
+.boton .btn {
+  padding: 5px 20px;
+  background-color: #cbfe1c;
+}
+.boton .btn:hover {
+  background-color: #bdee1d;
+}
+header .bg-img {
+  background-image: url(../gallery/hero-bg-H6PoyNYD.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  object-fit: cover;
+  position: relative;
+}
+.bg-img .bg-lear {
+  background-color: rgba(0, 0, 0, 0.829);
+  object-fit: cover;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+.hero {
+  margin-top: 50px;
+  padding-top: 50px;
+}
+.container {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  padding-left: 5px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: 900;
+  font-size: 70px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.hero h1 .color-h1 {
+  color: #cbfe1c;
+}
+.hero p {
+  padding-bottom: 20px;
+  padding-left: 5px;
+  color: gray;
+}
+.hero .mybtn {
+  background-color: #cbfe1c;
+  margin-left: 5px;
+  padding: 15px 30px;
+  font-size: 17px;
+  font-weight: 600;
+  transition: all 0.5s;
+  color: rgb(17, 14, 14);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.hero .mybtn:hover {
+  background-color: #bdee1def;
+}
+.hero .mybtn2 {
+  margin-left: 10px;
+  border: #cbfe1c 2px solid;
+  color: #cbfe1c;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 13px 30px;
+  transition: all 0.5s;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.hero .mybtn2:hover {
+  background-color: #cbfe1c;
+  color: rgb(17, 14, 14);
+}
+.next-hero {
+  background: linear-gradient(to right, #cbfe1c, #2ffe1c);
+  margin-top: 100px;
+  border-radius: 15px;
+}
+.next-hero img {
+  padding: 3px;
+  width: 98%;
+  margin: auto;
+  border-radius: 15px;
+  height: 400px;
+  position: relative;
+}
+.divs {
+  background-color: rgb(28, 31, 31);
+  padding: 15px 15px;
+  height: 90px;
+  border-radius: 5px;
+  border: gray 1px solid;
+  position: absolute;
+  bottom: 20px;
+
+  right: 300px;
+}
+.divs .divs2 p {
+  color: gray;
+}
+.divs .divs2 span {
+  color: #ffffff;
+  font-size: 20px;
+}
+.imges img {
+  border-radius: 25px;
+  height: 300px;
+  width: 33%;
+}
+@media (max-width: 767px) {
+  .carousel-item img {
+    width: 100% !important;
+    display: block;
+  }
+}
+@media (min-width: 768px) {
+  .carousel-item img {
+    width: 33%;
+  }
+}
+.our-game p {
+  position: relative;
+  color: #cbfe1c;
+  font-weight: bold;
+}
+
+.our-game h2 {
+  font-size: 50px;
+  font-weight: bold;
+}
+.mybtn3 {
+  border: #cbfe1c 2px solid;
+  color: #cbfe1c;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 13px 30px;
+  transition: all 1s;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.mybtn3:hover {
+  color: black;
+  background-color: #cbfe1c;
+}
+.mybtn4:hover {
+  height: 50px;
+  width: 50px;
+  border-radius: 25px;
+  border: #cbfe1c 2px solid;
+}
+.title::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to left, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  left: 450px;
+  bottom: 10px;
+}
+.title::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to right, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  right: 450px;
+  bottom: 10px;
+}
+/*.imges img {
+  transition: all 1s;
+}
+.img-hover1 img:hover {
+  background: linear-gradient(
+    to bottom,
+    rgba(201, 254, 28, 0.596) rgba(201, 254, 28, 0.384)
+  );
+  border: #cbfe1c 2px solid;
+}
+*/
+.What-We-Do p {
+  position: relative;
+  color: #cbfe1c;
+  font-weight: bold;
+  position: relative;
+}
+
+.What-We-Do h2 {
+  font-size: 55px;
+  font-weight: bold;
+}
+.What-We-Do h3 {
+  font-size: 50px;
+  font-weight: bold;
+}
+.What-We-Do h3 span {
+  color: #cbfe1c;
+}
+.title2::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to left, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  left: 450px;
+  bottom: 10px;
+}
+.title2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to right, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  right: 450px;
+  bottom: 10px;
+}
+.What-We-Do .card1 {
+  padding: 30px 25px;
+  aspect-ratio: 1;
+  border: rgba(80, 76, 76, 0.377) 2px solid;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.418);
+  transition: all 1s;
+}
+.What-We-Do .card1 h4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 0 20px;
+}
+.What-We-Do .card1 span {
+  padding: 20px;
+  background-color: rgb(42, 42, 49);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+.What-We-Do .card1 span i {
+  transition: all 1s;
+  color: #cbfe1c;
+}
+.card1:hover {
+  border: #cbfe1c solid 2px;
+}
+.card1:hover span {
+  background-color: #cbfe1c;
+  color: black;
+}
+.card1 span:hover i {
+  color: black;
+}
+
+.What-We-Do .card2 {
+  padding: 30px 25px;
+  aspect-ratio: 1;
+  border: rgba(80, 76, 76, 0.377) 2px solid;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.418);
+  transition: all 1s;
+}
+.What-We-Do .card2 h4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 0 20px;
+}
+.What-We-Do .card2 span {
+  padding: 20px;
+  background-color: rgb(42, 42, 49);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+.What-We-Do .card2 span i {
+  transition: all 1s;
+  color: #cbfe1c;
+}
+.card2:hover {
+  border: #cbfe1c solid 2px;
+}
+.card2:hover span {
+  background-color: #cbfe1c;
+  color: black;
+}
+.card2 span:hover i {
+  color: black;
+}
+.What-We-Do .card3 {
+  margin-top: 3px;
+
+  aspect-ratio: 1;
+}
+.What-We-Do .card3 img {
+  border-radius: 10px;
+  width: 100%;
+}
+.What-We-Do .card4 {
+  padding: 35px 25px;
+  aspect-ratio: 1;
+  border: rgba(80, 76, 76, 0.377) 2px solid;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.418);
+  transition: all 1s;
+}
+.What-We-Do .card4 h4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 0 20px;
+}
+.What-We-Do .card4 span {
+  padding: 20px;
+  background-color: rgb(42, 42, 49);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+.What-We-Do .card4 span i {
+  transition: all 1s;
+  color: #cbfe1c;
+}
+.card4:hover {
+  border: #cbfe1c solid 2px;
+}
+.card4:hover span {
+  background-color: #cbfe1c;
+  color: black;
+}
+.card4 span:hover i {
+  color: black;
+}
+.What-We-Do .card5 {
+  padding: 40px 25px;
+  aspect-ratio: 1;
+  border: rgba(80, 76, 76, 0.377) 2px solid;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.418);
+  transition: all 1s;
+}
+.What-We-Do .card5 h4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 0 20px;
+}
+.What-We-Do .card5 span {
+  padding: 20px;
+  background-color: rgb(42, 42, 49);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+.What-We-Do .card5 span i {
+  transition: all 1s;
+  color: #cbfe1c;
+}
+.card5:hover {
+  border: #cbfe1c solid 2px;
+}
+.card5:hover span {
+  background-color: #cbfe1c;
+  color: black;
+}
+.card5 span:hover i {
+  color: black;
+}
+.What-We-Do .card6 {
+  margin-top: 3px;
+
+  aspect-ratio: 1;
+}
+.What-We-Do .card6 img {
+  width: 100%;
+  border-radius: 10px;
+}
+.What-We-Do .card7 {
+  padding: 40px 25px;
+  aspect-ratio: 1;
+  border: rgba(80, 76, 76, 0.377) 2px solid;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.418);
+  transition: all 1s;
+}
+.What-We-Do .card7 h4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 0 20px;
+}
+.What-We-Do .card7 span {
+  padding: 20px;
+  background-color: rgb(42, 42, 49);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+.What-We-Do .card7 span i {
+  transition: all 1s;
+  color: #cbfe1c;
+}
+.card7:hover {
+  border: #cbfe1c solid 2px;
+}
+.card7:hover span {
+  background-color: #cbfe1c;
+  color: black;
+}
+.card7 span:hover i {
+  color: black;
+}
+.What-We-Do .card8 {
+  padding: 40px 25px;
+  aspect-ratio: 1;
+  border: rgba(80, 76, 76, 0.377) 2px solid;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.418);
+  transition: all 1s;
+}
+.What-We-Do .card8 h4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 0 20px;
+}
+.What-We-Do .card8 span {
+  padding: 20px;
+  background-color: rgb(42, 42, 49);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+.What-We-Do .card8 span i {
+  transition: all 1s;
+  color: #cbfe1c;
+}
+.card8:hover {
+  border: #cbfe1c solid 2px;
+}
+.card8:hover span {
+  background-color: #cbfe1c;
+  color: black;
+}
+.card8 span:hover i {
+  color: black;
+}
+.line {
+  height: 10px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  padding-bottom: 20px;
+}
+
+.line::before {
+  content: "";
+  height: 3px;
+  width: 50%;
+  background: linear-gradient(
+    to left,
+    rgb(203, 254, 28) 0%,
+    rgba(0, 0, 0, 0.425) 100%
+  );
+}
+.logos .conten img {
+  border-radius: 25px;
+  margin-left: 10px;
+}
+.logos {
+  overflow: hidden;
+  width: 100%;
+}
+.conten {
+  display: flex;
+  animation: move-left 10s linear infinite;
+}
+@keyframes move-left {
+  from {
+    transform: translatex(0);
+  }
+  to {
+    transform: translatex(-50%);
+  }
+}
+.logos2 .conten2 img {
+  border-radius: 25px;
+  margin-left: 10px;
+}
+.logos2 {
+  overflow: hidden;
+  width: 100%;
+}
+.conten2 {
+  display: flex;
+  animation: move-right 10s linear infinite;
+}
+@keyframes move-right {
+  from {
+    transform: translatex(-50%);
+  }
+  to {
+    transform: translatex(0);
+  }
+}
+.our-team .title3 {
+  color: #cbfe1c;
+  font-weight: bold;
+  position: relative;
+}
+.our-team h2 {
+  font-size: 55px;
+  font-weight: bold;
+}
+.our-team .m-title {
+  color: grey;
+  font-size: 20px;
+}
+.title3::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to left, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  left: 450px;
+  bottom: 10px;
+}
+.title3::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to right, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  right: 450px;
+  bottom: 10px;
+}
+
+.our-team img {
+  border-radius: 15px;
+}
+.img1 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img1:hover img {
+  filter: grayscale(0%);
+}
+.our-team .row h4 {
+  font-size: 27px;
+  font-weight: bold;
+}
+.img1 {
+  position: relative;
+}
+.img-content {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.our-team .row span {
+  color: #cbfe1c;
+  font-size: 15px;
+}
+.our-team .row p {
+  color: grey;
+  font-size: 12px;
+}
+.img2 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img2:hover img {
+  filter: grayscale(0%);
+}
+.img2 {
+  position: relative;
+}
+.img-content2 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.img3 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img3:hover img {
+  filter: grayscale(0%);
+}
+.img3 {
+  position: relative;
+}
+.img-content3 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.img4 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img4:hover img {
+  filter: grayscale(0%);
+}
+.img4 {
+  position: relative;
+}
+.img-content4 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.img5 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img5:hover img {
+  filter: grayscale(0%);
+}
+.img5 {
+  position: relative;
+}
+.img-content5 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.img6 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img6:hover img {
+  filter: grayscale(0%);
+}
+.img6 {
+  position: relative;
+}
+.img-content6 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.img7 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img7:hover img {
+  filter: grayscale(0%);
+}
+.img7 {
+  position: relative;
+}
+.img-content7 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.img8 img {
+  width: 100%;
+  overflow: hidden;
+  filter: grayscale(100%);
+  transition: all 0.3s;
+}
+.img8:hover img {
+  filter: grayscale(0%);
+}
+.img8 {
+  position: relative;
+}
+.img-content8 {
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+}
+.contact-us .title4 {
+  color: #cbfe1c;
+  font-weight: bold;
+  position: relative;
+}
+.contact-us h2 {
+  font-size: 50px;
+  font-weight: bold;
+}
+.contact-us .n-title {
+  color: grey;
+  font-size: 20px;
+}
+.title4::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to left, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  left: 450px;
+  bottom: 10px;
+}
+.title4::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to right, #cbfe1c, rgba(0, 0, 0, 0.692));
+  position: absolute;
+  right: 450px;
+  bottom: 10px;
+}
+.color-bg {
+  background-color: rgb(21, 21, 41);
+}
+.div1 {
+  background-color: rgba(27, 27, 51, 0.959);
+  padding: 20px;
+  border-radius: 15px;
+}
+.div1 span {
+  background-color: #cbfe1c;
+  width: 60px;
+  height: 60px;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.div1 span i {
+  margin-left: 15px;
+  margin-top: 8px;
+  padding-right: 5px;
+}
+.div1 h4 {
+  padding-top: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.div1 p {
+  color: grey;
+}
+.div2 {
+  background-color: rgba(27, 27, 51, 0.959);
+  padding: 20px;
+  border-radius: 15px;
+}
+.div2 span {
+  background-color: #cbfe1c;
+  width: 60px;
+  height: 60px;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.div2 span i {
+  margin-left: 15px;
+  margin-top: 8px;
+  padding-right: 5px;
+}
+.div2 h4 {
+  padding-top: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.div2 p {
+  color: grey;
+}
+.div3 {
+  background-color: rgba(27, 27, 51, 0.959);
+  padding: 20px;
+  border-radius: 15px;
+}
+.div3 span {
+  background-color: #cbfe1c;
+  width: 60px;
+  height: 60px;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.div3 span i {
+  margin-left: 15px;
+  margin-top: 8px;
+  padding-right: 5px;
+}
+.div3 h4 {
+  padding-top: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.div3 p {
+  color: grey;
+}
+.div4 {
+  border-radius: 15px;
+  padding: 15px 20px;
+  background: linear-gradient(to right, #cbfe1c, #6ffe1ce3);
+}
+.div4 h4 {
+  font-weight: bold;
+  font-size: 27px;
+  padding-top: 15px;
+  padding-bottom: 5px;
+}
+.div4 ul {
+  list-style: none;
+}
+.div4 ul li {
+  background-color: black;
+  margin-left: 15px;
+  width: 40px;
+  height: 40px;
+}
+.div4 ul li i {
+  margin-top: 5px;
+  margin-left: 5px;
+  margin-top: 5px;
+  color: #cbfe1c;
+}
+.div4 ul li:hover {
+  background-color: rgba(37, 36, 36, 0.788);
+}
+form {
+  background-color: rgba(27, 27, 51, 0.959);
+  padding: 20px;
+  border-radius: 15px;
+}
+form h3 {
+  font-weight: 100px;
+  font-size: 30px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+}
+form .form-btnn {
+  background-color: #cbfe1c;
+  border-radius: 10px;
+}
+form button:hover {
+  background-color: #bdee1d;
+}
+.htoo {
+  border-top: gray solid 1px;
+  color: #cbfe1c;
+  text-align: center;
+  padding-top: 10px;
+}
+.htoo p {
+  color: gray;
+}
+
+.sidebar {
+  padding-top: 10px;
+  padding-bottom: 10px;
+
+  background-color: black;
+}
+
+.lest1 h4 {
+  color: #cbfe1c;
+  font-weight: bold;
+  font-size: 20px;
+}
+.lest1 p {
+  color: rgb(133, 129, 129);
+}
+.lest1 h4 i {
+  margin-right: 10px;
+}
+.sidebar .lest1 ul {
+  list-style: none;
+}
+.sidebar .lest1 ul li {
+  margin-left: 10px;
+}
+.sidebar .lest1 ul li i {
+  color: gray;
+  transition: all 1s;
+}
+.lest1 ul li i:hover {
+  color: #cbfe1c;
+}
+.lest2 ul {
+  list-style: none;
+  color: gray;
+}
+.lest2 ul li:hover {
+  color: #cbfe1c;
+}
+.sidebar2 {
+  background-color: black;
+  padding-top: 10px;
+}
+.sidebar2 span {
+  color: gray;
+}
+.sidebar2 {
+  border-top: gray solid 1px;
+  padding: 20px;
+}
